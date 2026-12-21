@@ -1,0 +1,24 @@
+Reference,Qty,Value,Footprint,Datasheet,Link
+C1,1,100 nF,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,https://yageogroup.com/content/datasheet/asset/file/KEM_C1002_X7R_SMD,https://www.digikey.co.uk/en/products/detail/kemet/C0603C104K5RACTU/1465594
+"C2,C3",2,10uF,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/658/CL10A106MA8NRNC_Spec.pdf,https://www.digikey.co.uk/en/products/detail/samsung-electro-mechanics/CL10A106MA8NRNC/3887527
+C5,1,470uF,Capacitor_THT:CP_Radial_D10.0mm_P5.00mm,https://www.rubycon.co.jp/wp-content/uploads/catalog-aluminum/PX.pdf,https://www.digikey.co.uk/en/products/detail/rubycon/35PX470MEFC10X12-5/3134236
+F1,1,15A,Fuse:Fuse_1206_3216Metric_Pad1.42x1.75mm_HandSolder,https://www.eaton.com/content/dam/eaton/products/electronic-components/resources/data-sheet/eaton-3216ff-surface-mount-fuse-data-sheet.pdf,https://www.digikey.co.uk/en/products/detail/eaton-electronics-division/TR-3216FF15-R/1473422
+"H1,H2,H3,H4",4,M3,MountingHole:MountingHole_3.2mm_M3_Pad_Via,N/A,N/A
+J1,1,SERVO1,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,https://app.adam-tech.com/products/download/data_sheet/201605/ph1-xx-ua-data-sheet.pdf,https://www.digikey.co.uk/en/products/detail/adam-tech/PH1-03-UA/9830289
+J2,1,SERVO2,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,https://app.adam-tech.com/products/download/data_sheet/201605/ph1-xx-ua-data-sheet.pdf,https://www.digikey.co.uk/en/products/detail/adam-tech/PH1-03-UA/9830289
+J3,1,SERVO3,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,https://app.adam-tech.com/products/download/data_sheet/201605/ph1-xx-ua-data-sheet.pdf,https://www.digikey.co.uk/en/products/detail/adam-tech/PH1-03-UA/9830289
+J4,1,SERVO4,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,https://app.adam-tech.com/products/download/data_sheet/201605/ph1-xx-ua-data-sheet.pdf,https://www.digikey.co.uk/en/products/detail/adam-tech/PH1-03-UA/9830289
+J5,1,Conn_01x03_Socket,Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical,https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/937/Female_Headers.100_DS.pdf,https://www.digikey.co.uk/en/products/detail/sullins-connector-solutions/PPTC031LFBN-RC/810143
+J6,1,Conn_01x11_Socket,Connector_PinSocket_2.54mm:PinSocket_1x11_P2.54mm_Vertical,https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/937/Female_Headers.100_DS.pdf,https://www.digikey.co.uk/en/products/detail/sullins-connector-solutions/PPTC111LFBN-RC/810150
+J7,1,Conn_01x02_Pin,Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal,https://cdn.shopify.com/s/files/1/0695/1347/8453/files/XT60PW-M.pdf,https://www.switchelectronics.co.uk/products/male-xt60pw-gold-plated-connector-30a-amass?currency=GBP&country=GB&variant=45374583374133&utm_source=google&utm_medium=cpc&utm_campaign=Google%20Shopping&stkn=bbf1d20e1ed7&gad_source=1&gad_campaignid=23321857875&gbraid=0AAAAAqEgT0AB7qgAYhPSoME385v6j7syl&gclid=CjwKCAiA2MDXBhBUEiwAD-YB-z2A8Kiasxt6zzRv5E7puB5c81EbFWl8U5Z7ENgUgVt_G0wmfThO2xoCRLsQAvD_BwE
+R1,1,120,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,https://www.vishay.com/docs/20035/dcrcwe3.pdf,https://www.digikey.co.uk/en/products/detail/vishay-dale/CRCW0805120RFKEA/1175531
+U1,1,SN65HVD230,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,http://www.ti.com/lit/ds/symlink/sn65hvd230.pdf,https://www.digikey.co.uk/en/products/detail/texas-instruments/SN65HVD230D/1574496?srsltid=AYCX9vK2UbjHk6bHjkaFzxppNcl8jhb_24cfkZCk-QI4Xf32QiQfs8r9
+U2,1,ESP32-S3-DevKitC,Espressif:ESP32-S3-DevKitC,,https://www.digikey.co.uk/en/products/detail/espressif-systems/ESP32-S3-DEVKITC-1-N8R8/15295894?srsltid=AYCX9vKuDas7g-cDRVIWyBib7OUYviCeHqVX6fn1FbMvFK4FQnm1NZgU
+U3,1,R-78E5.0-1.0,Converter_DCDC:Converter_DCDC_RECOM_R-78E-0.5_THT,https://www.recom-power.com/pdf/Innoline/R-78Exx-1.0.pdf,https://www.digikey.co.uk/en/products/detail/recom-power/R-78E5.0-1.0/4930585?gclsrc=aw.ds&gad_source=1&gad_campaignid=22862122441&gbraid=0AAAAADrbLlgQ61CSds6IWFxXfwKpnriZf&gclid=CjwKCAiA2MDXBhBUEiwAD-YB-6DhSF643NN-esFCdk8DqDX2Sn9Kig1Uc9srCAp8nevxjzDLMIwsXRoChX4QAvD_BwE
+,,,,,
+Servos,4,,,,https://www.switchelectronics.co.uk/products/ft5330m-high-torque-67g-35-5kg-cm-digital-180-rotation-servo-feetech
+,,,,,
+,,,,,
+,,,,,
+,,,,,
+,,,`,,
